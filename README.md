@@ -147,6 +147,8 @@ It enables users to explore findings and identify areas requiring management att
 
 [View the Live Interactive Dashboard](https://johnjalil.netlify.app/#executive)
 
+## Limitations
+
 - Employee performance scores show minimal variation, averaging approximately 3.60 across most groups, suggesting that the dataset may be synthetic.
 - Annual scores in the department performance dataset range from 3.06 to 4.99, differing from the averages calculated using individual employee performance records.
 - Active employees classified as uninsured have either pending or expired insurance status, rather than confirmed absence of coverage.
